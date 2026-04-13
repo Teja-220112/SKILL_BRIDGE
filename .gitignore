@@ -1,0 +1,9 @@
+.env
+vendor/
+uploads/
+.vscode/
+*.log
+test_data.txt.env
+vendor/
+.vscode/
+uploads/
